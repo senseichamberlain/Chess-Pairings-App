@@ -1,12 +1,12 @@
 // Offline cache for Chess Tournament Pairings. Bump VERSION after changing any file.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'chess-pairings-' + VERSION;
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'jspdf.umd.min.js',
-  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png',
-  'fonts/big-shoulders-display-latin-600-normal.woff2', 'fonts/big-shoulders-display-latin-800-normal.woff2',
-  'fonts/rethink-sans-latin-400-normal.woff2', 'fonts/rethink-sans-latin-500-normal.woff2', 'fonts/rethink-sans-latin-700-normal.woff2',
-  'fonts/jetbrains-mono-latin-500-normal.woff2'
+  'icon.svg', 'icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png',
+  'big-shoulders-display-latin-600-normal.woff2', 'big-shoulders-display-latin-800-normal.woff2',
+  'rethink-sans-latin-400-normal.woff2', 'rethink-sans-latin-500-normal.woff2', 'rethink-sans-latin-700-normal.woff2',
+  'jetbrains-mono-latin-500-normal.woff2'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
