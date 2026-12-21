@@ -1,32 +1,32 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2F6B4F"><meta name="description" content="Round robin, bracket and Swiss chess tournament pairings, standings and printable PDFs."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#E6E2DC"><meta name="description" content="Round robin, bracket and Swiss chess tournament pairings, standings and printable PDFs."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Chess Tournament Pairings</title>
-<style>@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:600;font-display:swap;src:url(big-shoulders-display-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url(big-shoulders-display-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Rethink Sans';font-style:normal;font-weight:400;font-display:swap;src:url(rethink-sans-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Rethink Sans';font-style:normal;font-weight:500;font-display:swap;src:url(rethink-sans-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Rethink Sans';font-style:normal;font-weight:700;font-display:swap;src:url(rethink-sans-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url(jetbrains-mono-latin-500-normal.woff2) format('woff2')}</style>
+<style>@font-face{font-family:'Playfair Display';font-style:normal;font-weight:500;font-display:swap;src:url(playfair-display-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600 900;font-display:swap;src:url(playfair-display-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(poppins-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:500 600;font-display:swap;src:url(poppins-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(poppins-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url(jetbrains-mono-latin-500-normal.woff2) format('woff2')}</style>
 <style>
-/* Layout: single mobile column, max 640px; tournament hall green + brass on cool paper */
+/* Layout: single mobile column, max 640px; warm gray paper, charcoal ink, wood accents (club poster style) */
 :root{
-  --sq-light:#E4EAE5; --sq-dark:#2F6B4F; --tint:#DCE8E0; --pattern:rgba(47,107,79,.07);
-  --bg:#F3F5F2; --surface:#FFFFFF; --ink:#18201D; --muted:#5D6A64; --line:#DCE2DE;
-  --accent:#2F6B4F; --accent-ink:#FFFFFF; --brass:#A87A2E; --soft:#E6EEE9;
-  --danger:#A43B2B; --white-sq:#F7F4EC; --black-sq:#2A2F2C;
-  --gold:#D9B35B; --silver:#C3CBC7; --bronze:#C98A5B; --podium-ink:#18201D;
-  --display:"Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
-  --body:"Rethink Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sq-light:#E6E2DC; --sq-dark:#8A5A2E; --tint:#DDD7CF; --pattern:rgba(58,53,51,.06);
+  --bg:#E6E2DC; --surface:#F2EFEA; --ink:#3A3533; --muted:#655C56; --line:#CFC8BF;
+  --accent:#3A3533; --accent-ink:#F2EFEA; --brass:#8A5A2E; --soft:#E0DAD2;
+  --danger:#A43B2B; --white-sq:#F2EFEA; --black-sq:#3A3533;
+  --gold:#D9B35B; --silver:#C3CBC7; --bronze:#C98A5B; --podium-ink:#3A3533;
+  --display:"Playfair Display", Georgia, serif;
+  --body:"Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#121715; --surface:#1A211E; --ink:#E7ECE9; --muted:#97A49E; --line:#2C3632;
-  --accent:#5DAE86; --accent-ink:#0D1411; --brass:#D3A55A; --soft:#20302A;
-  --sq-light:#26302C; --sq-dark:#5DAE86; --tint:#1C2C25; --pattern:rgba(93,174,134,.08); --danger:#E07B69; --white-sq:#E9E5DA; --black-sq:#0B0E0D; --gold:#C9A04A; --silver:#8E9994; --bronze:#A8714A; --podium-ink:#121715; color-scheme:dark}}
+  --bg:#24201E; --surface:#302B28; --ink:#ECE6DE; --muted:#B3A99F; --line:#463F3B;
+  --accent:#E6E2DC; --accent-ink:#24201E; --brass:#D9A66E; --soft:#3A3431;
+  --sq-light:#3A3431; --sq-dark:#D9A66E; --tint:#2C2724; --pattern:rgba(236,230,222,.06); --danger:#E07B69; --white-sq:#ECE6DE; --black-sq:#1A1716; --gold:#C9A04A; --silver:#8E9994; --bronze:#A8714A; --podium-ink:#24201E; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#121715; --surface:#1A211E; --ink:#E7ECE9; --muted:#97A49E; --line:#2C3632;
-  --accent:#5DAE86; --accent-ink:#0D1411; --brass:#D3A55A; --soft:#20302A;
-  --sq-light:#26302C; --sq-dark:#5DAE86; --tint:#1C2C25; --pattern:rgba(93,174,134,.08); --danger:#E07B69; --white-sq:#E9E5DA; --black-sq:#0B0E0D; --gold:#C9A04A; --silver:#8E9994; --bronze:#A8714A; --podium-ink:#121715; color-scheme:dark}
+  --bg:#24201E; --surface:#302B28; --ink:#ECE6DE; --muted:#B3A99F; --line:#463F3B;
+  --accent:#E6E2DC; --accent-ink:#24201E; --brass:#D9A66E; --soft:#3A3431;
+  --sq-light:#3A3431; --sq-dark:#D9A66E; --tint:#2C2724; --pattern:rgba(236,230,222,.06); --danger:#E07B69; --white-sq:#ECE6DE; --black-sq:#1A1716; --gold:#C9A04A; --silver:#8E9994; --bronze:#A8714A; --podium-ink:#24201E; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{background:var(--bg)}
 body{margin:0;min-height:100%;background:var(--bg) linear-gradient(180deg, var(--tint) 0px, color-mix(in srgb, var(--tint) 50%, var(--bg)) 220px, var(--bg) 520px) no-repeat;color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45}
 .wrap{max-width:640px;margin:0 auto;padding-inline:16px;padding-block:20px 48px;display:flex;flex-direction:column;gap:20px}
-h1,h2{font-family:var(--display);font-weight:800;letter-spacing:.01em;margin:0;text-wrap:balance;line-height:1.05}
+h1,h2{font-family:var(--display);font-weight:500;letter-spacing:.01em;margin:0;text-wrap:balance;line-height:1.05}
 h1{font-size:2.4rem;text-transform:uppercase}
 h2{font-size:1.45rem;text-transform:uppercase}
 .eyebrow{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}

@@ -1,11 +1,11 @@
 // Offline cache for Chess Tournament Pairings. Bump VERSION after changing any file.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CACHE = 'chess-pairings-' + VERSION;
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'jspdf.umd.min.js',
   'icon.svg', 'icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png',
-  'big-shoulders-display-latin-600-normal.woff2', 'big-shoulders-display-latin-800-normal.woff2',
-  'rethink-sans-latin-400-normal.woff2', 'rethink-sans-latin-500-normal.woff2', 'rethink-sans-latin-700-normal.woff2',
+  'playfair-display-latin-500-normal.woff2', 'playfair-display-latin-700-normal.woff2',
+  'poppins-latin-400-normal.woff2', 'poppins-latin-500-normal.woff2', 'poppins-latin-700-normal.woff2',
   'jetbrains-mono-latin-500-normal.woff2'
 ];
 self.addEventListener('install', e => {
