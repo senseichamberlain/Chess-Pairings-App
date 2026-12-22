@@ -1,5 +1,5 @@
 // Offline cache for Chess Tournament Pairings. Bump VERSION after changing any file.
-const VERSION = 'v6';
+const VERSION = 'v7';
 const CACHE = 'chess-pairings-' + VERSION;
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'jspdf.umd.min.js',

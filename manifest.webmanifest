@@ -1,6 +1,6 @@
 {
-  "name": "Chess Tournament Pairings",
-  "short_name": "Chess Pairings",
+  "name": "Chess Tournaments",
+  "short_name": "Chess Tournaments",
   "description": "Round robin, bracket and Swiss chess tournament pairings, standings and printable PDFs.",
   "id": "./",
   "start_url": "./",
